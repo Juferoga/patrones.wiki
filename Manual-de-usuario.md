@@ -40,4 +40,7 @@ Gracias a esta, el usuario tiene la capacidad de navegar por el aplicativo y acc
 ***
 ## Perfil
 
-* uiououo
+![image](https://github.com/Juferoga/patrones/assets/136873001/619e402d-95a4-45ad-89d3-b769d41f7b50)
+
+### 1. 
+### 2. 
