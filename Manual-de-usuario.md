@@ -114,5 +114,46 @@ Tras oprimir el botón se despliega una pequeña interfaz de confirmación para 
 
 ***
 ## Mis compras
-#### hola
+
+### Nueva compra
+
+No pssss aquí se compran las maricadas XD
+
+#### 1. Películas
+
+Seleccionamos películas.
+
+#### 2. Funciones
+
+Seleccionamos la función.
+
+#### 3. Asientos
+
+Seleccionamos el(los) asiento(s).
+
+#### 4. Snacks
+
+Seleccionamos el(los) snack(s).
+
+#### 5. Pago
+
+Pagamos.
+
+#### 6. Confirmación
+
+Confirmamos.
+
+### Histórico
+
+![image](https://github.com/Juferoga/patrones/assets/136873001/20dd69b7-b48f-4297-8f59-88519f14584f)
+
+Permite ver el registro de todas las compras hechas en el sistema. Además, de contar con una funcionalidad extra: 
+
+#### 1. Detalles de compra
+
+![image](https://github.com/Juferoga/patrones/assets/136873001/04e1ff0a-7920-4e05-a4bb-db850d528661)
+
+Devela todos los datos guardados de la compra seleccionada.
+
+
  
