@@ -42,5 +42,5 @@ Gracias a esta, el usuario tiene la capacidad de navegar por el aplicativo y acc
 
 ![image](https://github.com/Juferoga/patrones/assets/136873001/619e402d-95a4-45ad-89d3-b769d41f7b50)
 
-### 1. 
-### 2. 
+### 1. Eliminar cuenta: Permite al usuario eliminar su cuenta del sistema.
+### 2. Editar: permite al usuario modificar su información personal: teléfono, Dirección, Email.
