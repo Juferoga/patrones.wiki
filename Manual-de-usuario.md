@@ -42,10 +42,75 @@ Gracias a esta, el usuario tiene la capacidad de navegar por el aplicativo y acc
 
 ![image](https://github.com/Juferoga/patrones/assets/136873001/619e402d-95a4-45ad-89d3-b769d41f7b50)
 
+En esta interfaz el usuario puede ver la información básica de su cuenta: nombre, apellido, fecha de nacimiento, genero, teléfono, dirección, email y representante. Además, de contar con las siguientes funcionalidades: 
+
 ### 1. Eliminar cuenta 
 
 Permite al usuario eliminar su cuenta del sistema.
 
 ### 2. Editar
 
-permite al usuario modificar su información personal: teléfono, Dirección, Email.
+Permite al usuario modificar su información personal: teléfono, Dirección, Email.
+
+***
+## Gestión de usuarios
+
+![image](https://github.com/Juferoga/patrones/assets/136873001/5792cd56-f0b2-4564-af55-579b00121f55)
+
+En esta interfaz el usuario (si cuenta con permisos para ello) puede visualizar en su plenitud los registros de la base de datos tanto de empleados como clientes. Además, de contar con las siguientes funcionalidades: 
+
+### 1. Nuevo
+
+Permite crear nuevos registros (empleados o clientes), para esto se debe de diligenciar el siguiente formulario: 
+
+![image](https://github.com/Juferoga/patrones/assets/136873001/80b0a9e8-83cd-457e-9913-55fa3d3140dd)
+
+Una vez llenados los campos debe dar clic en el botón “Guardar”.
+
+### 2. Editar
+
+Permite modificar la información personal del empleado o cliente seleccionado. Comparte la misma interfaz de la creación de registros.
+
+### 3. Eliminar
+
+Permite eliminar el registro seleccionado.
+
+![image](https://github.com/Juferoga/patrones/assets/136873001/6d40762f-b3d9-4fb4-a7a7-ee35dcfe0419)
+
+Tras oprimir el botón se despliega una pequeña interfaz de confirmación para evitar borrados accidentales.
+
+***
+## Mi inventario
+
+![image](https://github.com/Juferoga/patrones/assets/136873001/d970ae99-d22b-4d4e-a6d6-b72854275440)
+
+En esta interfaz el usuario (si cuenta con permisos para ello) puede visualizar en su plenitud los registros de la base de datos tanto de snacks como tickets. Además, de contar con las siguientes funcionalidades: 
+
+### 1. Nuevo
+
+Permite crear nuevos registros (snacks o tickets), para esto se debe de diligenciar los siguientes formularios: 
+
+Para snacks:
+
+![image](https://github.com/Juferoga/patrones/assets/136873001/05ada53a-6433-4a01-b9a5-829fd237db53)
+
+Para tickets:
+
+![image](https://github.com/Juferoga/patrones/assets/136873001/3536657a-1ac2-440e-ae09-9e447e71ef75)
+
+Una vez llenados los campos debe dar clic en el botón “Save”.
+
+### 2. Editar
+
+Permite modificar la información de los snacks o tickets seleccionados. Comparte la misma interfaz de la creación de registros.
+
+### 3. Eliminar
+
+Permite eliminar el registro seleccionado.
+
+![image](https://github.com/Juferoga/patrones/assets/136873001/b3e63ca9-ce43-49ad-9184-5c8ce7a96a23)
+
+Tras oprimir el botón se despliega una pequeña interfaz de confirmación para evitar borrados accidentales.
+
+
+ 
