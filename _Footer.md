@@ -1,12 +1,13 @@
-# Logueo de usuario
+![image](https://github.com/Juferoga/patrones/assets/136873001/3fa13093-d756-4fd5-8111-4ca45a181129)
 
-***
-Al momento de entrar en el aplicativo web, se encontrará con la vista:
+# Manual de usuario
+## “Portal web Cine Pacho”
 
-![image](https://github.com/Juferoga/patrones/assets/136873001/3b5f406e-6564-472d-a93e-d31134a03d4e)
+Integrantes:
+Juan Felipe Rodríguez Galindo - 20181020158
+Brayan Stiven Yate Prada - 20192020151
+Jonathan Estiven Castellanos - 20191020003
+Mateo Bohorquez - 20162021299
 
-Allí deberá ingresar el usuario que corresponde al correo de su cuenta, su contraseña.
-
-Si existe algún error en los campos el aplicativo le notificará esto y no podrá loguearse.
-
-![image](https://github.com/Juferoga/patrones/assets/136873001/1aa46b4d-aae4-4031-914c-820a5801adf6)
+Corte de entrega:
+11/07/2023
