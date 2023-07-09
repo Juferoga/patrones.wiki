@@ -176,18 +176,35 @@ Permite a los usuarios (si cuenta con permisos para ello) visualizar 4 tipos dif
 
 ![image](https://github.com/Juferoga/patrones/assets/136873001/a68913a9-6d3c-4c12-95c3-e9b96f6f816e)
 
+Permite visualizar la siguiente información: 
+* Ingreso total de las compras (snacks y tickets) generados en el multiplex.
+* Valoración promedio de las películas emitidas en el multiplex.
+* Coste promedio de los artículos (snacks y tickets) ofrecidos en el multiplex.
+* Total de asientos reservados en las diferentes salas del multiplex.
+* Duración promedio de las películas emitidas en las salas del multiplex.
+
 ### Producto Cantidad
+
+> Nota aclaratoria: En el eje X (horizontal) del grafico podemos ver el id de cada uno de los productos disponibles en el multiplex.
 
 ![image](https://github.com/Juferoga/patrones/assets/136873001/03954dc1-dc88-419a-b0e8-6b03ad1c416d)
 
+Permite visualizar mediante un gráfico de barras la cantidad vendida de cada uno de los productos vendidos en el multiplex.
+
 ### Función por película
+
+> Nota aclaratoria: En el eje X (horizontal) del grafico podemos ver el id de cada una de las películas emitidas en las diferentes salas disponibles en el multiplex.
 
 ![image](https://github.com/Juferoga/patrones/assets/136873001/4023014d-c73b-4c9d-9195-416e0930148e)
 
+Permite visualizar mediante un gráfico de barras la cantidad de funciones con las que conto cada película en las diferentes salas disponibles en el multiplex.
+
 ### Compras por cliente
+
+> Nota aclaratoria: En el eje X (horizontal) del grafico podemos ver el id de cada uno de los usuarios registrados en el sistema.
 
 ![image](https://github.com/Juferoga/patrones/assets/136873001/11386dc3-583a-487e-9597-de7a264381a5)
 
-
+Permite visualizar mediante un gráfico de barras la cantidad de compras realizadas por cada uno de los clientes en el multiplex.
 
  
