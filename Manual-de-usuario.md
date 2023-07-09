@@ -16,6 +16,9 @@ Si existe algún error en los campos el aplicativo le notificará esto y no podr
 
 ![image](https://github.com/Juferoga/patrones/assets/136873001/9305c563-179f-4b89-9bc5-0f9b7d7ee816)
 
+## 1. 
+## 2.
+
 ***
 # Menú
 
@@ -26,6 +29,4 @@ En la parte izquierda de la pantalla se puede ver la interfaz:
 Gracias a esta, el usuario tiene la capacidad de navegar por el aplicativo y acceder a las diferentes funcionalidades del mismo, mismas que se explicaran a continuación.
 
 ***
-***
-
 # Perfil
