@@ -1,28 +1,38 @@
 ***
 # Logueo de usuario
 
-Al momento de entrar en el aplicativo web, se encontrará con la interfaz:
+La primera interfaz que se encontrará al intentar acceder al aplicativo web es: 
 
 ![image](https://github.com/Juferoga/patrones/assets/136873001/3b5f406e-6564-472d-a93e-d31134a03d4e)
 
-Allí deberá ingresar el usuario que corresponde al correo de su cuenta, su contraseña.
+Allí deberá ingresar su usuario y contraseña, y pulsar en el botón "Iniciar sesión".
 
 Si existe algún error en los campos el aplicativo le notificará esto y no podrá loguearse.
+
+> El aviso es visible por un par de segundos en la esquina superior derecha de la pantalla
 
 ![image](https://github.com/Juferoga/patrones/assets/136873001/1aa46b4d-aae4-4031-914c-820a5801adf6)
 
 ***
 # Vista general del aplicativo
 
+Una vez iniciada la sesión el usuario se encontrará con la siguiente interfaz: 
+
 ![image](https://github.com/Juferoga/patrones/assets/136873001/9305c563-179f-4b89-9bc5-0f9b7d7ee816)
 
+Antes de explicar cómo acceder a las diferentes funcionalidades del aplicativo es importante destacar dos elementos que están presentes en todas y cada una de las interfases disponibles. estos son: 
+
 ## 1. Menú del perfil
+
+> Ubicado en la parte superior derecha de la pantalla
 
 ![image](https://github.com/Juferoga/patrones/assets/136873001/6c33eae5-ebed-4ca8-bbe8-017b23e8a71a)
 
 Este pequeño menú le permite al usuario acceder a la información de su perfil, acceder a las configuraciones avanzadas del sistema (si cuenta con permisos para ello) y salir del aplicativo.
 
 ## 2. Desplegable de selección de multiplex
+
+> Ubicado en la parte inferior derecha de la pantalla
 
 ![image](https://github.com/Juferoga/patrones/assets/136873001/ca2e915e-8c67-48ab-9deb-d6c3176bb8bb)
 
@@ -31,11 +41,11 @@ Permite al usuario elegir en que Multiplex del cine desea realizar sus operacion
 ***
 # Menú
 
-En la parte izquierda de la pantalla se puede ver la interfaz:
+> Ubicado en la parte izquierda de la pantalla
 
 ![image](https://github.com/Juferoga/patrones/assets/136873001/225aaed2-6f08-452b-bd1a-7b558942562e)
 
-Gracias a esta, el usuario tiene la capacidad de navegar por el aplicativo y acceder a las diferentes funcionalidades del mismo, mismas que se explicaran a continuación.
+Interfaz en la que el usuario tiene la capacidad de navegar por el aplicativo y acceder a las diferentes funcionalidades del mismo, mismas que se explicaran a continuación.
 
 ***
 ## Perfil
