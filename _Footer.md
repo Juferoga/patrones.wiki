@@ -1,7 +1,6 @@
 ![image](https://github.com/Juferoga/patrones/assets/136873001/3fa13093-d756-4fd5-8111-4ca45a181129)
 
-# Manual de usuario
-## “Portal web Cine Pacho”
+#“Portal web Cine Pacho”
 
 Integrantes:
 Juan Felipe Rodríguez Galindo - 20181020158
