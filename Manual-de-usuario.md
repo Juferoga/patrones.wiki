@@ -165,5 +165,29 @@ Permite ver el registro de todas las compras hechas en el sistema. Además, de c
 
 Devela todos los datos guardados de la compra seleccionada.
 
+***
+## Estadísticas
+
+Permite a los usuarios (si cuenta con permisos para ello) visualizar 4 tipos diferentes de estadísticas: 
+
+> Nota aclaratoria: las estadísticas mostradas dependen del multiplex escogido por el usuario en el Desplegable de selección de multiplex.
+
+### Generales
+
+![image](https://github.com/Juferoga/patrones/assets/136873001/a68913a9-6d3c-4c12-95c3-e9b96f6f816e)
+
+### Producto Cantidad
+
+![image](https://github.com/Juferoga/patrones/assets/136873001/03954dc1-dc88-419a-b0e8-6b03ad1c416d)
+
+### Función por película
+
+![image](https://github.com/Juferoga/patrones/assets/136873001/4023014d-c73b-4c9d-9195-416e0930148e)
+
+### Compras por cliente
+
+![image](https://github.com/Juferoga/patrones/assets/136873001/11386dc3-583a-487e-9597-de7a264381a5)
+
+
 
  
