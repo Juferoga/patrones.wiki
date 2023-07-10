@@ -97,4 +97,4 @@ python manage.py createsuperuser
 7) El entorno de desarrollo se a creado a cabalidad.
 
 [![Juan Felipe Rodriguez Galindo](https://img.shields.io/badge/Juferoga-github-br?style=flat-square)](https://github.com/Juferoga)
-[1][https://gist.github.com/Juferoga/29decb31076d29288248f5680b69f391]
+[https://gist.github.com/Juferoga/29decb31076d29288248f5680b69f391][1]
