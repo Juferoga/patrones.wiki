@@ -37,7 +37,9 @@ $ ```docker-compose up -d # el menos d es para ejecutarlo como demonio```
 
 ### PATRONES Backend
 
+
 En este repositorio se encuentra el desarrollo de la sección que maneja el backend del aplicativo para la empresa PATRONES, el cual se desarrollo haciendo uso de la tecnología de docker, Django y xhtml2pdf.
+
 ---
 
 ### Instrucciones para utilizar el backend
