@@ -1,5 +1,15 @@
-# Ensamblado del sistema
+Este manual técnico proporciona instrucciones sobre cómo configurar y ejecutar el proyecto "Portal web Cine Pacho", que consta de un front-end desarrollado con Angular, un back-end desarrollado en Django y una base de datos desarrollada en SqlLite.
+
+# Requisitos Previos
+
+Antes de comenzar, asegúrate de tener instalados los siguientes componentes en tu
+máquina:
+
+* Node.js (versión recomendada: 14.x)
+* Python (versión recomendada: 3.x)
 ---
+
+# Ensamblado del sistema
 
 ## FRONTEND
 
@@ -7,9 +17,9 @@ El repositorio ya contiene todos los archivos necesarios para realizar el despli
 
 Primeramente se tienen los archivos:
 
-* Dockerfile:        Con el cual se construirá la imagen de nuestro aplicativo.
+* Dockerfile: Con el cual se construirá la imagen de nuestro aplicativo.
 * docker-compose.yml El cual es el encargado de ayudar al despliegue de todos los servicios de forma ágil.
-* .nginx/nginx.conf  El cual nos permitirá dentro de la imagen servir nuestro aplicativo en el puerto 80.150px
+* .nginx/nginx.conf El cual nos permitirá dentro de la imagen servir nuestro aplicativo en el puerto 80.150px
 
 Comandos si esta en el servidor y desea desplegar el aplicativo con las últimas actualizaciones primero baje e contenedor que ya esta subido
 
@@ -33,10 +43,11 @@ Luego levantar el servicio
 
 $ ```docker-compose up -d # el menos d es para ejecutarlo como demonio```
 
+***
+
 ## BACKEND
 
 ### PATRONES Backend
-
 
 En este repositorio se encuentra el desarrollo de la sección que maneja el backend del aplicativo para la empresa PATRONES, el cual se desarrollo haciendo uso de la tecnología de docker, Django y xhtml2pdf.
 
