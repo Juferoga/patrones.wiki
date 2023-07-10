@@ -207,4 +207,34 @@ Permite visualizar mediante un gráfico de barras la cantidad de funciones con l
 
 Permite visualizar mediante un gráfico de barras la cantidad de compras realizadas por cada uno de los clientes en el multiplex.
 
+***
+## Configuraciones avanzadas 
+
+> Apartado solo disponible para los administradores de administradores, ya que se puede manipular en su plenitud todo el aplicativo. Accedemos a estas tras pulsar el botón: 
+
+![image](https://github.com/Juferoga/patrones/assets/136873001/ba5f5333-bed4-4754-a6dd-62c935a3d842)
+
+Tras pulsar el botón se nos redireccionara a la siguiente interfaz: 
+
+![back](https://github.com/Juferoga/patrones/assets/136873001/8dec2142-6caa-4b9d-9a06-7eb771638dea)
+
+En la que debemos pulsar el botón "Ir al admin", el cual nos redireccionara a: 
+
+![image](https://github.com/Juferoga/patrones/assets/136873001/e93cfe68-d2e3-4010-8970-289530be90fd)
+
+En esta el usuario tendrá que ingresar su usuario y contraseña, y pulsar en el botón "Log in".
+
+Si algo falla se muestra lo siguiente: 
+ 
+![image](https://github.com/Juferoga/patrones/assets/136873001/c5f95344-8226-4505-beca-9fe4c235f1b1)
+
+Si el ingreso es exitoso se redireccionará a: 
+
+![image](https://github.com/Juferoga/patrones/assets/136873001/c989a2f8-d0cd-49aa-8082-c6790b629fd4)
+
+Este es el panel de administrador de Django en el que se pueden realizar tareas como agregar, editar y eliminar registros de la base de datos. También se pueden crear usuarios y grupos de usuarios, y asignar permisos a los mismos.
+
+
+
+
  
