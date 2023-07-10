@@ -2,14 +2,18 @@ Este manual técnico proporciona instrucciones sobre cómo configurar y ejecutar
 
 # Requisitos Previos
 
-Antes de comenzar, asegúrate de tener instalados los siguientes componentes en tu
-máquina:
+Antes de comenzar, asegúrate de tener instalados los siguientes componentes en la máquina:
 
-* Node.js (versión recomendada: 14.x)
-* Python (versión recomendada: 3.x)
+## Requisitos despliegue
+* Docker, Docker swarm o docker-compose
+
+## Requisitos desarrollo
+* Node.js (versión recomendada: 16.20) [Recomendamos seguir la guía o ejecutar el script][1]
+* Python (versión recomendada: 3.8)
+
 ---
 
-# Ensamblado del sistema
+# Ensamblado del sistema para despliegue
 
 ## FRONTEND
 
@@ -49,7 +53,7 @@ $ ```docker-compose up -d # el menos d es para ejecutarlo como demonio```
 
 ### PATRONES Backend
 
-En este repositorio se encuentra el desarrollo de la sección que maneja el backend del aplicativo para la empresa PATRONES, el cual se desarrollo haciendo uso de la tecnología de docker, Django y xhtml2pdf.
+En este repositorio se encuentra el desarrollo de la sección que maneja el backend del aplicativo para la empresa PATRONES, el cual se desarrollo haciendo uso de la tecnología de docker, Django y weasyprint.
 
 ---
 
@@ -93,3 +97,4 @@ python manage.py createsuperuser
 7) El entorno de desarrollo se a creado a cabalidad.
 
 [![Juan Felipe Rodriguez Galindo](https://img.shields.io/badge/Juferoga-github-br?style=flat-square)](https://github.com/Juferoga)
+[1][https://gist.github.com/Juferoga/29decb31076d29288248f5680b69f391]
