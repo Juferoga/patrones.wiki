@@ -127,29 +127,45 @@ Tras oprimir el botón se despliega una pequeña interfaz de confirmación para 
 
 ### Nueva compra
 
-No pssss aquí se compran las maricadas XD
-
 #### 1. Películas
 
 Seleccionamos películas.
 
+![imagen](https://github.com/Juferoga/patrones/assets/42847785/d3d8be74-0cdd-4b36-a3f9-6fd53222167b)
+
 #### 2. Funciones
+
+![imagen](https://github.com/Juferoga/patrones/assets/42847785/33e5c4c3-bb0f-4eea-973c-eaa0f9f216f4)
 
 Seleccionamos la función.
 
-#### 3. Asientos
+#### 4. Salas
+
+![imagen](https://github.com/Juferoga/patrones/assets/42847785/36a60a4e-b225-4bae-bea6-eaca5786586f)
+
+Seleccionamos la sala.
+
+#### 5. Asientos
+
+![imagen](https://github.com/Juferoga/patrones/assets/42847785/6539e0a7-3d59-4124-85f3-c0a669a49771)
 
 Seleccionamos el(los) asiento(s).
 
-#### 4. Snacks
+#### 6. Snacks
+
+![imagen](https://github.com/Juferoga/patrones/assets/42847785/a9695954-4b0b-4d9f-8bb4-57e90efcc81d)
 
 Seleccionamos el(los) snack(s).
 
-#### 5. Pago
+#### 7. Pago
+
+![imagen](https://github.com/Juferoga/patrones/assets/42847785/b5f0fadf-c1ce-4833-b186-79d9cb14d9fe)
 
 Pagamos.
 
-#### 6. Confirmación
+#### 8. Confirmación
+
+![imagen](https://github.com/Juferoga/patrones/assets/42847785/97382638-bca2-4581-b42e-8b049f1a400a)
 
 Confirmamos.
 
